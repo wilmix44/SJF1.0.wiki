@@ -2,7 +2,8 @@ Welcome to the SJF1.0 wiki!
 ===========================
 
 
-ABOUT  SHINEJAVAFRAMEWORK(SJF)   
+ABOUT  SHINEJAVAFRAMEWORK(SJF) 
+===============================  
 
 SHINEJAVAFRAMEWORK(SJF)   is  invented  by  wilmixjemin  j  
 
